@@ -44,13 +44,13 @@ export const PROJECTS: readonly Project[] = [
   },
   {
     id: 'ver-salud',
-    name: 'Ver Salud',
+    name: 'VerSalud',
     url: 'https://versalud.com.ar/',
-    rubro: 'Salud domiciliaria',
-    summary: 'Sitio + Google Ads · Salud domiciliaria',
+    rubro: 'Cuidado de adultos mayores',
+    summary: 'Sitio + Google Ads · Cuidado de adultos mayores',
     image: verSalud,
-    alt: 'Página de inicio del sitio Ver Salud',
+    alt: 'Página de inicio del sitio VerSalud',
     services: ['Desarrollo web', 'SEO', 'Google Ads'],
-    text: 'Sitio para un servicio de atención médica domiciliaria, con campañas de Google Ads y medición con Google Analytics.',
+    text: 'Sitio para un servicio de cuidado de adultos mayores a domicilio en CABA y Gran Buenos Aires, con campañas de Google Ads y medición con Google Analytics.',
   },
 ];
